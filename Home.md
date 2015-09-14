@@ -1,3 +1,3 @@
 # Wavelet
 
-Service Oriented nodejs applicatio
+Service Oriented nodejs application
